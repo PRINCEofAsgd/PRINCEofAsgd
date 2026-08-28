@@ -7,12 +7,6 @@
   <a href="https://www.douyin.com/user/MS4wLjABAAAAqMBHTKsqMfKY5EldZgzCmvx6l3x-4sawM42QNPFn03LAB2oveG0wDDgPJNnDZNTa?from_tab_name=main"><img src="https://img.shields.io/badge/抖音-散宫烛-000000?logo=tiktok&logoColor=white&labelColor=111827" alt="抖音" /></a>
 </p>
 
-</div>
-
-## Tech Stack
-
-<div align="center">
-
 <p>
   <img src="./assets/tech-stack/language/go.svg"
        alt="Go" 
@@ -92,15 +86,29 @@
 
 </div>
 
-## 💼 Work Experience
+<table>
+<tr>
+<td valign="top" width="50%">
 
-- <img src="./assets/company/vion-tech.svg" alt="VionTech" title="VionTech" height="16" /> [VionVision](https://www.vion-tech.com) -- Backend Engineering Intern (Go) -- 2026.04 to 2026.08
+### 💼 Work Experience
 
-## <img src="./assets/tech-stack/tool/terminal-green.svg" alt="Terminal" title="Terminal" height="17" /> Open Source Experience
+<p>
+<img src="./assets/company/vion-tech.svg" alt="VionTech" title="VionTech" height="16" /> <strong><a href="https://www.vion-tech.com">VionVision</a></strong> -- <code>Backend Engineering Intern (Go)</code> -- <code>2026.04 to 2026.08</code><br/>
+</p>
 
-- <img src="./assets/company/sealos.svg" alt="Sealos" title="Sealos" height="16" /> Committer of [Sealos](https://github.com/labring/sealos) — An AI-native cloud operating system built on Kubernetes.
+</td>
+<td valign="top" width="48%">
 
-## GitHub Activity
+### <img src="./assets/tech-stack/tool/terminal-green.svg" alt="Terminal" title="Terminal" height="17" /> Open Source Experience
+
+- <img src="./assets/company/sealos.svg" alt="Sealos" title="Sealos" height="16" /> **Committer of [Sealos](https://github.com/labring/sealos)** — An AI-native cloud operating system built on Kubernetes.
+
+</td>
+</tr>
+</table>
+
+
+<div align="center">
 
 <!-- STATS:START -->
 | Repositories | Commits | Pull Requests | Stars |
@@ -109,3 +117,5 @@
 <!-- STATS:END -->
 
 <sub>Updated automatically by GitHub Actions.</sub>
+
+</div>

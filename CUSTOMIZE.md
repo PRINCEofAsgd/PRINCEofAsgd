@@ -119,30 +119,39 @@ Markdown 图片语法 `![PROJECT_NAME](...)` 可以显示图片，但不方便�
 
 行内图标应尽量使用接近正方形的 Logo；过宽的横向 Logo 即使高度较小，也可能占用过多文本空间。
 
-### Work Experience
+### 两列经历区
 
-仅填写愿意公开的经历。推荐格式：
+工作经历与开源经历使用原生 HTML 表格并排展示：左列宽度为 `50%`，右列为 `48%`，`valign="top"` 让两列内容从顶部对齐。表格内部保留空行，以确保 GitHub 能继续解析标题和 Markdown 列表。
 
-```markdown
-## 💼 Work Experience
+```html
+<table>
+<tr>
+<td valign="top" width="50%">
 
-- <img src="./assets/company/company-logo.svg" alt="COMPANY_NAME" title="COMPANY_NAME" height="16" /> [COMPANY_NAME](https://example.com) -- ROLE -- 20XX.XX to Present
+#### 💼 Work Experience
+
+<p>
+<img src="./assets/company/company-logo.svg" alt="COMPANY_NAME" title="COMPANY_NAME" height="16" /> <strong><a href="https://example.com">COMPANY_NAME</a></strong> -- <code>ROLE</code> -- <code>20XX.XX to Present</code><br/>
+</p>
+
+</td>
+<td valign="top" width="48%">
+
+#### <img src="./assets/tech-stack/tool/terminal-icon.svg" alt="Terminal" title="Terminal" height="17" /> Open Source Experience
+
+- <img src="./assets/company/project-logo.svg" alt="PROJECT_NAME" title="PROJECT_NAME" height="16" /> **Maintainer of [PROJECT_NAME](https://github.com/YOUR_USERNAME/YOUR_REPOSITORY)** — One-line description
+- <img src="./assets/company/project-logo.svg" alt="PROJECT_NAME" title="PROJECT_NAME" height="16" /> **Contributor to [PROJECT_NAME](https://github.com/OWNER/REPOSITORY)** — Main contribution
+
+</td>
+</tr>
+</table>
 ```
 
-暂无或不希望公开时，可以保留简短说明，也可以删除整个栏目。
-
-### Open Source Experience
-
-这里适合展示维护、参与或贡献过的开源项目：
-
-```markdown
-## <img src="./assets/tech-stack/tool/terminal-icon.svg" alt="Terminal" title="Terminal" height="17" /> Open Source Experience
-
-- <img src="./assets/company/project-logo.svg" alt="PROJECT_NAME" title="PROJECT_NAME" height="16" /> Maintainer of [PROJECT_NAME](https://github.com/YOUR_USERNAME/YOUR_REPOSITORY) — One-line description
-- <img src="./assets/company/project-logo.svg" alt="PROJECT_NAME" title="PROJECT_NAME" height="16" /> Contributor to [PROJECT_NAME](https://github.com/OWNER/REPOSITORY) — Main contribution
-```
-
-请根据真实角色使用 Maintainer、Contributor 或 Creator 等描述。
+- 工作经历放在左侧 `<td>` 的 `<p>` 中；增加多条时，每条末尾加入 `<br/>`。
+- 公司名可以用 `<strong>` 加粗，岗位和日期可以用 `<code>` 突出显示。
+- 开源经历放在右侧 `<td>` 中，继续使用以 `-` 开头的 Markdown 列表。
+- 请根据真实角色使用 Maintainer、Committer、Contributor 或 Creator 等描述。
+- 暂无某类经历时可以写简短说明；不要删除 `<td>`、`</td>`、`<tr>` 或 `</table>` 等配对标签。
 
 ## 4. 按需配置 GitHub Activity
 
