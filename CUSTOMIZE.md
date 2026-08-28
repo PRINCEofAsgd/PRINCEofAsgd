@@ -19,6 +19,7 @@ YOUR_USERNAME/YOUR_USERNAME
 - `scripts/update_stats.py`：读取统计表的字段，并更新脚本支持的 GitHub 数据。
 - `.github/workflows/update-stats.yml`：定时运行统计脚本并提交数据变化。
 - `CUSTOMIZE.md`：当前这份通用教程，不参与个人主页展示。
+- `example.md`：覆盖全部展示模块的脱敏成品模板，可复制后替换占位符。
 
 ## 3. 修改个人展示内容
 
@@ -153,7 +154,9 @@ Markdown 图片语法 `![PROJECT_NAME](...)` 可以显示图片，但不方便�
 - 请根据真实角色使用 Maintainer、Committer、Contributor 或 Creator 等描述。
 - 暂无某类经历时可以写简短说明；不要删除 `<td>`、`</td>`、`<tr>` 或 `</table>` 等配对标签。
 
-## 4. 按需配置 GitHub Activity
+## 4. 按需配置 GitHub Activity（可选）
+
+正式 `README.md` 默认不展示统计区；`example.md` 保留了完整示例。需要启用时，可把示例中的整个 `<div align="center">...</div>` 统计区复制到 README 底部。
 
 统计表的表头就是脚本配置。可以增删或调换列，脚本会识别支持的字段并只请求需要的数据。例如：
 
@@ -181,7 +184,9 @@ Markdown 图片语法 `![PROJECT_NAME](...)` 可以显示图片，但不方便�
 
 不在支持列表中的表头会被视为自定义字段，其原有值保持不变。某个 GitHub API 请求临时失败时，对应列也会保留旧值，其他可用字段仍会继续更新。
 
-请勿删除或重命名 `<!-- STATS:START -->` 和 `<!-- STATS:END -->`；脚本依靠它们定位统计表。统计区域应包含且只包含一行表头、一行对齐设置和一行数据。
+启用统计区后，请勿单独删除或重命名 `<!-- STATS:START -->` 和 `<!-- STATS:END -->`；脚本依靠它们定位统计表。统计区域应包含且只包含一行表头、一行对齐设置和一行数据。
+
+若两个标记都不存在，脚本会把统计展示视为已关闭并安全跳过；若只剩一个标记，则会报错，避免意外改坏 README。
 
 在本地预览更新效果：
 
@@ -194,6 +199,8 @@ python3 scripts/update_stats.py --username YOUR_USERNAME
 ## 5. 自动更新
 
 `.github/workflows/update-stats.yml` 默认每天运行一次，也可以在仓库的 Actions 页面手动触发。只有 README 数据发生变化时，工作流才会创建提交。
+
+当正式 README 没有统计标记时，工作流仍可正常完成，但不会请求统计数据或创建提交。
 
 如果默认分支启用了禁止机器人直接推送的分支保护规则，需要允许 GitHub Actions 写入，或自行把工作流改为创建 Pull Request。
 

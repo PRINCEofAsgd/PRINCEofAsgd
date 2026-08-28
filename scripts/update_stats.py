@@ -210,9 +210,14 @@ def render_table(
 
 
 def update_readme(readme_path: Path, username: str, token: Optional[str]) -> bool:
-    """Update recognized columns and preserve custom or unavailable values."""
+    """Update recognized columns, or skip when statistics are not displayed."""
     content = readme_path.read_text(encoding="utf-8")
-    if content.count(START_MARKER) != 1 or content.count(END_MARKER) != 1:
+    start_count = content.count(START_MARKER)
+    end_count = content.count(END_MARKER)
+    if start_count == 0 and end_count == 0:
+        print(f"{readme_path} has no statistics block; skipping.")
+        return False
+    if start_count != 1 or end_count != 1:
         raise RuntimeError("README must contain exactly one pair of statistics markers")
 
     before, remainder = content.split(START_MARKER, maxsplit=1)
@@ -274,4 +279,3 @@ def main() -> None:
 
 if __name__ == "__main__":
     main()
-

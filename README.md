@@ -106,16 +106,3 @@
 </td>
 </tr>
 </table>
-
-
-<div align="center">
-
-<!-- STATS:START -->
-| Repositories | Commits | Pull Requests | Stars |
-| :---: | :---: | :---: | :---: |
-| 7 | 22 | 2 | 2 |
-<!-- STATS:END -->
-
-<sub>Updated automatically by GitHub Actions.</sub>
-
-</div>
