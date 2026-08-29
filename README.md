@@ -92,16 +92,14 @@
 
 ### 💼 Work Experience
 
-<p>
-<img src="./assets/company/vion-tech.svg" alt="VionTech" title="VionTech" height="16" /> <strong><a href="https://www.vion-tech.com">VionVision</a></strong> -- <code>Backend Engineering Intern (Go)</code> -- <code>2026.04 to 2026.08</code><br/>
-</p>
+- <img src="./assets/company/vion-tech.svg" alt="VionTech" title="VionTech" height="16" /> **Intern of <strong><a href="https://www.vion-tech.com">VionVision</a></strong>** -- <code>Backend Engineer (Go)</code> and <code>Computer Vision Engineer</code> -- <code>2026.04</code> to <code>2026.08</code>
 
 </td>
 <td valign="top" width="48%">
 
 ### <img src="./assets/tech-stack/tool/terminal-green.svg" alt="Terminal" title="Terminal" height="17" /> Open Source Experience
 
-- <img src="./assets/company/sealos.svg" alt="Sealos" title="Sealos" height="16" /> **Committer of [Sealos](https://github.com/labring/sealos)** — An AI-native cloud operating system built on Kubernetes.
+- <img src="./assets/company/sealos.svg" alt="Sealos" title="Sealos" height="16" /> **Committer of [Sealos](https://github.com/labring/sealos)** -- <code>An AI-native cloud operating system</code> built on <code>Kubernetes</code> .
 
 </td>
 </tr>
