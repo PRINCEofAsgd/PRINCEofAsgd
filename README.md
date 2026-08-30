@@ -97,7 +97,7 @@
 </td>
 <td valign="top" width="48%">
 
-### <img src="./assets/tech-stack/tool/terminal-green.svg" alt="Terminal" title="Terminal" height="17" /> Open Source Experience
+### <img src="./assets/tech-stack/tool/terminal-green.svg" alt="Terminal" title="Terminal" height="16" /> Open Source Experience
 
 - <img src="./assets/company/sealos.svg" alt="Sealos" title="Sealos" height="16" /> **Committer of [Sealos](https://github.com/labring/sealos)** -- <code>An AI-native cloud operating system</code> built on <code>Kubernetes</code> .
 
