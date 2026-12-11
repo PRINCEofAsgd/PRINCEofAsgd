@@ -92,7 +92,11 @@
 
 ### 💼 Work Experience
 
-- <img src="./assets/company/vion-tech.svg" alt="VionTech" title="VionTech" height="16" /> **Intern of <strong><a href="https://www.vion-tech.com">VionVision</a></strong>** -- <code>Backend Engineer (Go)</code> and <code>Computer Vision Engineer</code> -- <code>2026.04</code> to <code>2026.08</code>
+- <img src="./assets/company/agibot-symbol.svg" alt="Agibot" title="Agibot" height="18" /> **<strong><a href="https://www.agibot.com.cn">Agibot</a></strong>** -- <code>Data Infra</code> -- <code>2027</code> to <code>~</code>
+
+### 🌱 Internship Experience
+
+- <img src="./assets/company/vion-tech.svg" alt="VionTech" title="VionTech" height="16" /> **<strong><a href="https://www.vion-tech.com">VionVision</a></strong>** -- <code>Backend (Go)</code> and <code>Computer Vision</code> -- <code>2026.04</code> to <code>2026.08</code>
 
 </td>
 <td valign="top" width="48%">
